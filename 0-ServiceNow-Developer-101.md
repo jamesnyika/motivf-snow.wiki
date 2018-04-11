@@ -9,6 +9,7 @@ In the course we will learn how to build business applications in ServiceNow. Th
 ## What you will need
 To perform well in this course you need
 * Access to a ServiceNow Instance from [developer.servicenow.com](https://developer.servicenow.com/app.do#!/home)
+Instances are free and you can use them to perform your assignments and tasks
 * A basic understanding of
   * Javascript
   * Databases and tables
