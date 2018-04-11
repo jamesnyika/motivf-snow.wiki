@@ -15,6 +15,8 @@ Map      | [Link to Google Map](https://www.google.com/maps/place/2231+Crystal+D
 
 ## Resources
 ----------
-Book  * Slack Channel
+Book is on Slack Channel
+
 Instance * [developer.servicenow.com](https://developer.servicenow.com/app.do#!/home)
+
 
