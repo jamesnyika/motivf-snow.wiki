@@ -15,3 +15,6 @@ Every developer needs to know the DNA of a system - its organizing principles an
 
 # ServiceNow Architecture
 
+# Setup and Building Blocks
+
+
