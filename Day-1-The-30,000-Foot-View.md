@@ -15,6 +15,17 @@ Every developer needs to know the DNA of a system - its organizing principles an
 
 # ServiceNow Architecture
 
+# Describing our Course Journey 
+We are going to be building an application. We are going to build it really well. 
+The application is an inspection process management application for the government. It will include components such as 
+* Data tables 
+* Service Catalogs and Catalog Items
+* Reports and Dashboards
+* Forms
+* Tasks and Task Automation
+* Business Rules 
+* A little scripting
+
 # Setup and Building Blocks
 
 
