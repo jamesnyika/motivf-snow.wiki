@@ -17,7 +17,7 @@ Every developer needs to know the DNA of a system - its organizing principles an
 
 # Describing our Course Journey 
 We are going to be building an application. We are going to build it really well. 
-The application is an Inspector General **Inspection Management** application for the government. It will include components such as 
+The application is an Inspector General **Inspection Management** application (IGIM) for the government. It will include components such as 
 * Data tables 
 * Service Catalogs and Catalog Items
 * Reports and Dashboards
